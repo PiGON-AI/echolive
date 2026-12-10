@@ -36,7 +36,18 @@ then talk directly over WebRTC: video, voice, screen, chat and files.
   text crosses to the other person. Milo's written notes use the brain the
   user chose in EchoMemory.
 - **A voice costume changes only the voice the other person hears.** Milo's
-  notes hear the user's own voice.
+  notes hear the user's own voice. This season's costumes are Santa, Elf and
+  Blitzen.
+- **The Christmas effects are seen by everyone in the call** (they're drawn
+  into the picture that is sent), and their sounds go out with the user's
+  voice only while the mic is on.
+- **The user's own tile is mirrored, like a mirror.** A background or
+  text that looks reversed in their own view looks right to the other
+  person. Nothing to fix.
+- **"Get the Christmas videos" downloads about 17 MB once,** from EchoTools'
+  GitHub release, checked before use. If it fails, ask for the log; the 15
+  Christmas pictures work without it. Their own pictures and videos stay on
+  their machine.
 - **The characters are not open source.** MIT covers EchoLive's source code
   only. Milo, Wispie and Xie, and everything that makes them who they are
   (names, looks and designs, artwork, 3D models, animations, films, sounds and

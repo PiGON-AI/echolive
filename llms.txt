@@ -74,11 +74,30 @@ regardless of this file.
 - In the call: chat and files up to 50 MB over the call's own data channel
   (nothing crosses until the receiver presses Save; SHA-256 checked; saved to
   Downloads/EchoLive); effects run locally in the page on Google's
-  MediaPipe Tasks Vision 1.2.2 with three bundled models (backgrounds, blur,
-  hand signs); seasonal sprites; voice costumes (EchoVoice's engine, run in
-  the page; only the outgoing voice wears it, Milo's notes hear the dry
-  microphone; the other person sees a badge); pop the call out to its own
-  window; leave, rejoin, end for everyone; automatic reconnection.
+  MediaPipe Tasks Vision 1.2.2 with three bundled models (background cut-out,
+  hand signs, face landmarks); pop the call out to its own window; leave, rejoin, end for everyone; automatic
+  reconnection.
+- Christmas (this release's season): four face effects drawn with three.js
+  r166 on the face landmarks, Santa Hat, Elf Hat, Blitzen's antlers and nose,
+  and the Grumpin (EchoTools' own grumpy green character, never another
+  studio's); each has a sound (mixed into the outgoing microphone only while
+  it is on and the effect sound toggle is on) and an optional matching
+  background. Everyone in the call sees them, because they are drawn into
+  the picture that is sent. Backgrounds: 15 Christmas pictures inside the
+  package, blur, and an optional Christmas video pack (8 videos, about 17 MB)
+  downloaded only when the user clicks "Get the Christmas videos": a zip from
+  the github.com/PiGON-AI/Echotools-Runtime release
+  `echolive-christmas-v1`, whose manifest's
+  SHA-256 is pinned in the code and whose every file is checked before use;
+  "Remove the Christmas videos" deletes it. Users can add their own pictures
+  (JPG, PNG, WebP, GIF, AVIF, BMP) or videos (MP4, MOV, WebM): copied into
+  the extension's own storage on their machine, never uploaded. Video
+  stickers (up to three) and voice costumes use Gemini's Christmas sprites.
+  Voice costumes: Santa, Elf and Blitzen (EchoVoice's engine and recipes, run
+  in the page; only the outgoing voice wears it, Milo's notes hear the dry
+  microphone; the other person sees a badge). The user's own tile is shown
+  mirrored, like a mirror; the other person sees the picture the right way
+  round, so mirrored text or backgrounds in the user's own view are expected.
 - Milo in the room: each person's OWN Milo, on their own machine, joins to
   take notes after the other screen shows the notice. Milo types; he doesn't
   talk in calls. Each person's speech is transcribed on their own machine

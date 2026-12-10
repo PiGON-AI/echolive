@@ -22,15 +22,25 @@ Three of Google's published MediaPipe models ship unmodified, under the
 
 - `media/selfie_segmenter.tflite`: separates you from your background
   ([Image segmenter](https://developers.google.com/edge/mediapipe/solutions/vision/image_segmenter)).
-- `media/selfie_multiclass_256x256.tflite`: the finer version of the same
-  separation (hair, face, body, clothes)
-  ([Image segmenter](https://developers.google.com/edge/mediapipe/solutions/vision/image_segmenter)).
 - `media/gesture_recognizer.task`: recognizes the hand signs that raise your
   hand or send a reaction
   ([Gesture recognizer](https://developers.google.com/edge/mediapipe/solutions/vision/gesture_recognizer)).
+- `media/face_landmarker.task`: follows your face for the Christmas effects
+  ([Face landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker)).
 
-All three run on your machine, inside the call window. They read only the
+`page/xmas/face-xy.bin` holds the face model's canonical face coordinates,
+taken from that same `face_landmarker.task`, and the Grumpin's face mesh uses
+MediaPipe's published face tessellation; both are © Google LLC under the
+Apache License 2.0.
+
+All of them run on your machine, inside the call window. They read only the
 picture from your own camera, and nothing they see leaves your computer.
+
+## three.js (the Christmas effects' 3D)
+
+`page/xmas/three.mjs` is [three.js](https://github.com/mrdoob/three.js)
+release r166 (© 2010–2024 three.js authors), bundled unmodified under the
+**MIT License**. License text: `page/xmas/LICENSE-three.txt`.
 
 ## Codicons (the call window's icons)
 
@@ -65,7 +75,6 @@ with their sources in [CREDITS.md](CREDITS.md).
 
 Everything else in the package is PiGON EVOLUTIVE AI LLC's own work. That
 includes the art of Milo in the room, the hand-sign and reaction pictures,
-the seasonal sprites, the call window's sounds, the Xie and Wispie
-backgrounds, and the small Windows helper that shares your computer's sound
+the seasonal sprites, the call window's sounds, and the small Windows helper that shares your computer's sound
 (`helpers/win-sound`, with its source beside it). See
 [CREDITS.md](CREDITS.md).

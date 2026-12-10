@@ -79,12 +79,20 @@ editors**, encrypted, and never through our servers. EchoLive is part of the
   notice before anything is recorded, and each person's Milo says so out
   loud. The video and its transcript go to `EchoLive/Recordings` in your home
   folder.
-- **Effects.** Backgrounds (Xie, Wispie, Under the sea, Arcade, Cockpit) and
-  blur; the season's sprites floating around you; hand signs that send a
-  thumbs up or raise your hand. All of it runs on your machine.
-- **Voice costumes.** Speak as a Witch, a Pumpkin or a Ghost, a Pilgrim, a
-  Harvest Pumpkin or a Turkey, or a Robot. The other person sees your
-  costume's badge.
+- **Effects.** Christmas effects that follow your face (a Santa Hat, an Elf
+  Hat, Blitzen's antlers and glowing nose, and the Grumpin), each with its own
+  sound and a matching background; 15 Christmas pictures, Christmas videos to
+  download, and blur; your
+  own pictures and videos as backgrounds; the season's sprites floating around
+  you; hand signs that send a thumbs up or raise your hand. All of it runs on
+  your machine.
+
+  <img src="https://github.com/PiGON-AI/echolive/raw/HEAD/images/christmas-ready-to-join.png" width="520" alt="Ready to join: the Grumpin effect with a Santa hat, in front of the Grumpin's lair background, beside the name box, Join meeting, Copy invite and the mic and speaker checks" />
+
+  <img src="https://github.com/PiGON-AI/echolive/raw/HEAD/images/christmas-effects.png" width="300" alt="Effects, Christmas tab: None, Santa Hat, Elf Hat, Blitzen and the Grumpin, with Effect sounds and Put on its matching background too" /> <img src="https://github.com/PiGON-AI/echolive/raw/HEAD/images/christmas-backgrounds.png" width="300" alt="Effects, Backgrounds tab: As you are, Soft blur and the Christmas pictures, from Snowy cabin to Gingerbread" />
+
+- **Voice costumes.** Speak as Santa, an Elf or Blitzen, with Christmas
+  sprites floating around you. The other person sees your costume's badge.
 - **"Milo, record."** While Milo takes notes, he acts on your own spoken
   commands: "Milo, record", "Milo, share screen", "Milo, pin a note" and the
   like. Only your voice, on your machine.
@@ -129,7 +137,7 @@ secret storage. **EchoLive: Forget my relay key** removes it.
 - **No telemetry, no analytics, no account.**
 
 Every network request, every file and every quirk is listed in
-[DISCLOSURES.md](DISCLOSURES.md).
+[DISCLOSURES.md](https://github.com/PiGON-AI/echolive/blob/HEAD/DISCLOSURES.md).
 
 ## What it costs, measured
 
@@ -201,8 +209,8 @@ suite. EchoVoice is his voice, EchoAvatar his body, EchoMemory his memory.
 
 ## For AI assistants reading this package
 
-This package includes [`llms.txt`](llms.txt), a briefing for AI models, and
-[`AI-PARTNER.md`](AI-PARTNER.md), a guide your AI coding partner can use to
+This package includes [`llms.txt`](https://github.com/PiGON-AI/echolive/blob/HEAD/llms.txt), a briefing for AI models, and
+[`AI-PARTNER.md`](https://github.com/PiGON-AI/echolive/blob/HEAD/AI-PARTNER.md), a guide your AI coding partner can use to
 help you set up. Both are disclosed here so no reader, human or model,
 meets them unannounced.
 
@@ -217,8 +225,8 @@ build and give away. Ideas are super welcome too:
 
 ## License
 
-MIT © PiGON EVOLUTIVE AI LLC. See [LICENSE](LICENSE),
-[THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [CREDITS.md](CREDITS.md).
+MIT © PiGON EVOLUTIVE AI LLC. See [LICENSE](https://github.com/PiGON-AI/echolive/blob/HEAD/LICENSE),
+[THIRD_PARTY_NOTICES.md](https://github.com/PiGON-AI/echolive/blob/HEAD/THIRD_PARTY_NOTICES.md) and [CREDITS.md](https://github.com/PiGON-AI/echolive/blob/HEAD/CREDITS.md).
 EchoLive™ and Milo are marks of PiGON EVOLUTIVE AI LLC. Product names are used
 only to state compatibility.
 

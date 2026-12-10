@@ -20,24 +20,27 @@ synthesized, not recorded. Owned by PiGON EVOLUTIVE AI LLC.
 
 ## Seasonal sprites
 
-The Halloween and Thanksgiving sprites that can float around you in a call
-(`page/sprites/`, and the tray's copies under `page/ui/assets/studio/sprites/`)
-and the filter overlays (`page/ui/assets/studio/filters/`): made by PiGON AI.
+The Christmas sprites that float around you with a voice costume and serve
+as the video stickers (`page/sprites/`): made by PiGON AI.
 Owned by PiGON EVOLUTIVE AI LLC.
 
-## Backgrounds
+## Christmas backgrounds
 
-`media/xie-space.mp4` and `media/wispie-air.mp4`: **Xie ©**, the galaxy
-chameleon, and **Wispie ©**, the air spirit, are copyrighted characters from
-PiGON's game **PokieVault ©**
-([@pokievaults on Instagram](https://www.instagram.com/pokievaults/)), so
-their looks and their films are © 2026 PiGON EVOLUTIVE AI LLC, all rights
-reserved. These two background films have no sound.
+`media/xmas-bg/*.jpg` (the Christmas pictures in Effects → Backgrounds) come
+from [Pixabay](https://pixabay.com) under the Pixabay Content License, or were
+made by PiGON with AI image tools; they are compressed copies that ship only
+inside EchoLive, never as separate files. `xmas-lair.jpg` is a still from
+PiGON's own Grumpin's lair video.
 
-`media/bg-underwater.mp4` (Under the sea), `media/bg-arcade.mp4` (Arcade) and
-`media/bg-cockpit.jpg` (Cockpit), with their menu thumbnails:
-**⚠ BEFORE SHIP: source and license to be confirmed by Myriam (REDTAPE).**
-The two films have no sound.
+## Christmas effects
+
+The Santa Hat, Elf Hat, Blitzen and **the Grumpin ©** were made by PiGON
+EVOLUTIVE AI LLC with its AI partners (their 3D shapes, motion and painted
+textures; the Grumpin is PiGON's own character). Their sounds
+(`page/xmas/*.mp3`) come from [Pixabay](https://pixabay.com) under the
+Pixabay Content License; they ship only inside EchoLive, never as separate
+files. The Santa Hat's 3D model and materials (`page/xmas/santa-hat.glb`) were
+created procedurally for PiGON.
 
 ## Code and models
 
