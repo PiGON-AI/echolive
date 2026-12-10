@@ -87,8 +87,6 @@ editors**, encrypted, and never through our servers. EchoLive is part of the
   you; hand signs that send a thumbs up or raise your hand. All of it runs on
   your machine.
 
-  <img src="https://github.com/PiGON-AI/echolive/raw/HEAD/images/christmas-ready-to-join.png" width="520" alt="Ready to join: the Grumpin effect with a Santa hat, in front of the Grumpin's lair background, beside the name box, Join meeting, Copy invite and the mic and speaker checks" />
-
   <img src="https://github.com/PiGON-AI/echolive/raw/HEAD/images/christmas-effects.png" width="300" alt="Effects, Christmas tab: None, Santa Hat, Elf Hat, Blitzen and the Grumpin, with Effect sounds and Put on its matching background too" /> <img src="https://github.com/PiGON-AI/echolive/raw/HEAD/images/christmas-backgrounds.png" width="300" alt="Effects, Backgrounds tab: As you are, Soft blur and the Christmas pictures, from Snowy cabin to Gingerbread" />
 
 - **Voice costumes.** Speak as Santa, an Elf or Blitzen, with Christmas
