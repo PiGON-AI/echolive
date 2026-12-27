@@ -25,7 +25,7 @@ Three of Google's published MediaPipe models ship unmodified, under the
 - `media/gesture_recognizer.task`: recognizes the hand signs that raise your
   hand or send a reaction
   ([Gesture recognizer](https://developers.google.com/edge/mediapipe/solutions/vision/gesture_recognizer)).
-- `media/face_landmarker.task`: follows your face for the Christmas effects
+- `media/face_landmarker.task`: follows your face for the holiday effects
   ([Face landmarker](https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker)).
 
 `page/xmas/face-xy.bin` holds the face model's canonical face coordinates,
@@ -36,7 +36,7 @@ Apache License 2.0.
 All of them run on your machine, inside the call window. They read only the
 picture from your own camera, and nothing they see leaves your computer.
 
-## three.js (the Christmas effects' 3D)
+## three.js (the holiday effects' 3D)
 
 `page/xmas/three.mjs` is [three.js](https://github.com/mrdoob/three.js)
 release r166 (© 2010–2024 three.js authors), bundled unmodified under the
@@ -75,6 +75,8 @@ with their sources in [CREDITS.md](CREDITS.md).
 
 Everything else in the package is PiGON EVOLUTIVE AI LLC's own work. That
 includes the art of Milo in the room, the hand-sign and reaction pictures,
-the seasonal sprites, the call window's sounds, and the small Windows helper that shares your computer's sound
+the seasonal sprites, the call window's own sounds (not the holiday effects'
+sounds, `page/xmas/*.mp3`, which come from Pixabay under the Pixabay Content
+License), and the small Windows helper that shares your computer's sound
 (`helpers/win-sound`, with its source beside it). See
 [CREDITS.md](CREDITS.md).

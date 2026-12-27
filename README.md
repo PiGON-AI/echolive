@@ -71,7 +71,9 @@ editors**, encrypted, and never through our servers. EchoLive is part of the
   over your editor window when they start, and that would end a call in
   progress, so EchoLive keeps them out of the call itself.
 - **Milo in the room.** Press the Milo button and your own Milo joins to take
-  notes. He types; he doesn't talk in calls. The other person sees "Milo is
+  notes. He types his notes. Out loud he says two things: a chat message
+  that just arrived (you can turn that off), and when a recording starts or
+  stops. The other person sees "Milo is
   taking notes" before he hears a word. Ask him to write up the summary,
   decisions and next steps, then send them to the other person, keep them, or
   propose a note to your EchoMemory Inbox.
@@ -79,15 +81,16 @@ editors**, encrypted, and never through our servers. EchoLive is part of the
   notice before anything is recorded, and each person's Milo says so out
   loud. The video and its transcript go to `EchoLive/Recordings` in your home
   folder.
-- **Effects.** Christmas effects that follow your face (a Santa Hat, an Elf
-  Hat, Blitzen's antlers and glowing nose, and the Grumpin), each with its own
-  sound and a matching background; 15 Christmas pictures, Christmas videos to
-  download, and blur; your
+- **Effects.** Holiday effects that follow your face (2027 glasses with a top
+  hat, a Santa Hat, an Elf Hat, Blitzen's antlers and glowing nose, and the
+  Grumpin), each with its own sound and a matching background; 14 built-in
+  pictures (midnight around the world, and Christmas), New Year and Christmas
+  videos to download, and blur; your
   own pictures and videos as backgrounds; the season's sprites floating around
   you; hand signs that send a thumbs up or raise your hand. All of it runs on
   your machine.
 
-  <img src="https://github.com/PiGON-AI/echolive/raw/HEAD/images/christmas-effects.png" width="300" alt="Effects, Christmas tab: None, Santa Hat, Elf Hat, Blitzen and the Grumpin, with Effect sounds and Put on its matching background too" /> <img src="https://github.com/PiGON-AI/echolive/raw/HEAD/images/christmas-backgrounds.png" width="300" alt="Effects, Backgrounds tab: As you are, Soft blur and the Christmas pictures, from Snowy cabin to Gingerbread" />
+  <img src="https://github.com/PiGON-AI/echolive/raw/HEAD/images/holiday-effects.png" width="300" alt="Effects, Holidays tab: None, 2027, Santa Hat, Elf Hat, Blitzen and The Grumpin, with Effect sounds and Put on its matching background too" /> <img src="https://github.com/PiGON-AI/echolive/raw/HEAD/images/holiday-backgrounds.png" width="300" alt="Effects, Backgrounds tab: New Year videos, then midnight in New York, London, Madrid, Sydney, Tokyo, Dubai, Beijing and St Petersburg" />
 
 - **Voice costumes.** Speak as Santa, an Elf or Blitzen, with Christmas
   sprites floating around you. The other person sees your costume's badge.
@@ -132,6 +135,14 @@ secret storage. **EchoLive: Forget my relay key** removes it.
 - **Milo's notes use the brain you chose** in EchoMemory. If it's an online
   service, the meeting's text goes to it; with a brain on your machine, it
   stays with you.
+- **Milo reads chat messages aloud, and that starts on.** The switch is in
+  Chat. It needs EchoVoice 1.5.1 or newer; with an older one he may stay
+  silent. He uses the voice you chose for him in EchoVoice. If that's a cloud
+  voice, its service receives the sender's name, the message and any file
+  name, to speak them; your computer's own voice or a local one keeps them
+  here. Web and email addresses are left out: he says "a link" or "an email
+  address" instead. One that looks just like a file name, such as notes.zip,
+  can still be read.
 - **No telemetry, no analytics, no account.**
 
 Every network request, every file and every quirk is listed in
@@ -139,8 +150,8 @@ Every network request, every file and every quirk is listed in
 
 ## What it costs, measured
 
-- **Package:** about 42 MB to download, 56 MB on disk. Most of that is the
-  effects: Google's MediaPipe engine and three of its models (about 38 MB),
+- **Package:** about 26 MB to download, 41 MB on disk. Most of that is the
+  effects: Google's MediaPipe engine and three of its models (about 27 MB),
   which run your backgrounds, blur and hand signs on your machine.
 - **The video engine:** about 48 MB, once, only if neither EchoLive nor
   Milo's ear has fetched it already.

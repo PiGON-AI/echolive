@@ -38,15 +38,23 @@ then talk directly over WebRTC: video, voice, screen, chat and files.
 - **A voice costume changes only the voice the other person hears.** Milo's
   notes hear the user's own voice. This season's costumes are Santa, Elf and
   Blitzen.
-- **The Christmas effects are seen by everyone in the call** (they're drawn
+- **Milo reads arriving chat messages aloud** through EchoVoice 1.5.1 or newer (setting
+  `echolive.readChatAloud`, on by default; the switch is in Chat). Only the
+  user hears him, unless their mic picks him up: suggest headphones. A cloud
+  voice chosen for Milo in EchoVoice receives the text it speaks: the
+  sender's name, the message and file names, with web and email addresses left out
+  (one that looks just like a file name, such as notes.zip, can still be read).
+  He also says out loud when a recording starts and stops.
+- **The holiday effects are seen by everyone in the call** (they're drawn
   into the picture that is sent), and their sounds go out with the user's
   voice only while the mic is on.
 - **The user's own tile is mirrored, like a mirror.** A background or
   text that looks reversed in their own view looks right to the other
   person. Nothing to fix.
-- **"Get the Christmas videos" downloads about 17 MB once,** from EchoTools'
-  GitHub release, checked before use. If it fails, ask for the log; the 15
-  Christmas pictures work without it. Their own pictures and videos stay on
+- **"Get the New Year videos" (about 13 MB) and "Get the Christmas videos"
+  (about 17 MB) each download once,** from EchoTools' GitHub releases, checked
+  before use. If one fails, ask for the log; the 14 built-in pictures work
+  without them. Their own pictures and videos stay on
   their machine.
 - **The characters are not open source.** MIT covers EchoLive's source code
   only. Milo, Wispie and Xie, and everything that makes them who they are

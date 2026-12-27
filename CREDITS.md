@@ -20,9 +20,17 @@ synthesized, not recorded. Owned by PiGON EVOLUTIVE AI LLC.
 
 ## Seasonal sprites
 
-The Christmas sprites that float around you with a voice costume and serve
+The Christmas and New Year sprites that float around you with a voice costume and serve
 as the video stickers (`page/sprites/`): made by PiGON AI.
 Owned by PiGON EVOLUTIVE AI LLC.
+
+## New Year backgrounds
+
+`media/newyear-bg/*.jpg` (midnight around the world in Effects → Backgrounds)
+were made by PiGON with AI image tools; they are imagined scenes, not
+photographs, and no connection with the places shown is implied. The New Year
+videos come from [Pixabay](https://pixabay.com) under the Pixabay Content
+License, compressed, and travel only as one pack for use inside EchoLive.
 
 ## Christmas backgrounds
 
@@ -41,6 +49,15 @@ textures; the Grumpin is PiGON's own character). Their sounds
 Pixabay Content License; they ship only inside EchoLive, never as separate
 files. The Santa Hat's 3D model and materials (`page/xmas/santa-hat.glb`) were
 created procedurally for PiGON.
+
+## New Year effect
+
+The 2027 glasses, the top hat and the confetti (`page/xmas/glasses2027.mjs`,
+`top-hat.mjs`, `newyear.mjs`) were made by PiGON EVOLUTIVE AI LLC with its AI
+partners, drawn entirely in code. The fireworks sound
+(`page/xmas/fireworks.mp3`) comes from [Pixabay](https://pixabay.com) under the
+Pixabay Content License; it ships only inside EchoLive, never as a separate
+file.
 
 ## Code and models
 
